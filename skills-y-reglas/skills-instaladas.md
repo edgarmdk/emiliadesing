@@ -13,5 +13,6 @@
 - creative-architect: dirección de arte con IA; consentimiento de quien presta cara o voz y sin testimonios falsos.
 - design-taste-frontend, impeccable y ui-ux-pro-max: sitios web y diseño de interfaces.
 - De emilkowalski/skills: emil-design-eng, apple-design, animation-vocabulary, animate, choreograph y learn-taste.
+- indicaciones-video-dr-karim: formato, marca, pantallas, animación, sonido, cortes y entrega de los videos del Dr. Karim. Ver [indicaciones de video](../dr-karim-selem/indicaciones-video.md).
 
 Parte de: [Skills y reglas](README.md).
