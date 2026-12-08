@@ -12,6 +12,8 @@ Canal de videos de educación en salud del Dr. Karim Selem, médico general. Des
 - [Video: ¿Correr un maratón me puede m@t@r?](video-maraton.md)
 - [Video: ¿Santa Claus está enfermo?](video-santa.md)
 - [Video: La enfermedad de Navidad](video-navidad.md)
+- [Video: ¿Te puedes morir de tristeza? (takotsubo)](video-takotsubo.md)
 - [Voz y audio](voz-y-audio.md)
 
 Volver al [mapa](../README.md).
+- [Personajes del reparto](../personajes/README.md)
