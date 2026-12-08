@@ -1,4 +1,4 @@
-# Video: Tu ex te puede romper el corazón… literal (síndrome de takotsubo)
+# Video: ¿Te puedes morir de tristeza? (síndrome de takotsubo)
 
 - Inicio: 7 dic 2026. Estado: guion esperando aprobación de Karim.
 - Formato: voz real de Karim; a cámara + pantalla cortada + animación completa. Comunidad médica.
@@ -10,3 +10,4 @@ Portada aprobada (7 dic 2026): [portada-takotsubo.png](portada-takotsubo.png), c
 
 Relacionado: [Dr. Karim Selem](README.md) · [Indicaciones de video](indicaciones-video.md) · [Salud responsable](../skills-y-reglas/salud-responsable.md)
 - 7 dic 2026: Emilia quitó lo del infarto del gancho y del título. Gancho: "¿Tu ex te puede romper el corazón? Sí. Literal." Portada: "TU EX TE ROMPIÓ EL CORAZÓN… LITERAL."
+- 7 dic 2026 (22:41): Emilia cambió el tema a "¿Te puedes morir de tristeza?". Intro con montaje: "Tu ex te cortó… / Tu perrito se fue al cielo… / Te corrieron del trabajo…" (Elena 09, Clara 13, Diego 10). Guion para todo público con términos técnicos en tarjetas. Portada: "¿TE PUEDES MORIR DE TRISTEZA?".

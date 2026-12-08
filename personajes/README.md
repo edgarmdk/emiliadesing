@@ -20,6 +20,6 @@ Reparto oficial de 16 personajes para los videos ilustrados en 2D (Dr. Karim Sel
 - Motion a 30 fps: arte por capas (cuerpo, brazos, cabeza, pelo, ojos, pupilas, párpados, cejas, bocas); reposo 3–5 s con ascenso ≤1 %; parpadeo 2-1-2/3 fotogramas cada 2–5 s; pupilas 2–4 f, cabeza 6–10 f con 3–6°; entradas 10–16 f; un gesto principal por plano; coleta con 2–3 f de retraso.
 - Por plano se define: duración, personaje, pose inicial, expresión, mirada, gesto principal y pose final.
 
-Usado en: [Tu ex te puede romper el corazón… literal](../dr-karim-selem/video-takotsubo.md) (Elena 09, triste, en la portada).
+Usado en: [¿Te puedes morir de tristeza?](../dr-karim-selem/video-takotsubo.md) (Elena 09, triste, en la portada).
 
 Relacionado: [Emilia](../README.md) · [Dr. Karim Selem](../dr-karim-selem/README.md) · [Reglas de video](../skills-y-reglas/reglas-video.md)
