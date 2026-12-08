@@ -12,3 +12,4 @@ Relacionado: [Dr. Karim Selem](README.md) · [Indicaciones de video](indicacione
 - 7 dic 2026: Emilia quitó lo del infarto del gancho y del título. Gancho: "¿Tu ex te puede romper el corazón? Sí. Literal." Portada: "TU EX TE ROMPIÓ EL CORAZÓN… LITERAL."
 - 7 dic 2026 (22:41): Emilia cambió el tema a "¿Te puedes morir de tristeza?". Intro con montaje: "Tu ex te cortó… / Tu perrito se fue al cielo… / Te corrieron del trabajo…" (Elena 09, Clara 13, Diego 10). Guion para todo público con términos técnicos en tarjetas. Portada: "¿TE PUEDES MORIR DE TRISTEZA?".
 - Remates del montaje (Emilia): ex → notificación "Se acabó."; perrito → fantasmita de perrito con aureola elevándose; trabajo → hoja con sello rojo "FIRED". La portada se queda con "Ex: tenemos que hablar…" (Emilia).
+- Primera prueba del montaje de intro con motion y sonido (9.4 s): Elena + "Se acabó.", Clara + perrito angelito elevándose, Diego + sello FIRED.

@@ -23,3 +23,7 @@ Reparto oficial de 16 personajes para los videos ilustrados en 2D (Dr. Karim Sel
 Usado en: [¿Te puedes morir de tristeza?](../dr-karim-selem/video-takotsubo.md) (Elena 09, triste, en la portada).
 
 Relacionado: [Emilia](../README.md) · [Dr. Karim Selem](../dr-karim-selem/README.md) · [Reglas de video](../skills-y-reglas/reglas-video.md)
+
+## Extras aprobados
+- [Perrito angelito](perrito-angel.png) (lo mandó Emilia el 7 dic 2026) y su versión en vector: [perro_angel.svg](perro_angel.svg). Se usa tal cual.
+- Versiones tristes en vector (solo cejas y boca cambiadas): Elena 09, [Clara 13](clara_triste.svg), [Diego 10](diego_triste.svg).
